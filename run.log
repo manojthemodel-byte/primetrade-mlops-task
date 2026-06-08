@@ -1,0 +1,27 @@
+2026-06-08 16:40:56,021 [INFO] Job start timestamp initiated.
+2026-06-08 16:40:56,025 [ERROR] Validation error or exception caught: Invalid config structure: YAML syntax error: mapping values are not allowed here
+  in "config.yaml", line 2, column 5
+2026-06-08 16:42:32,035 [INFO] Job start timestamp initiated.
+2026-06-08 16:42:32,035 [ERROR] Validation error or exception caught: Invalid config structure: YAML syntax error: mapping values are not allowed here
+  in "config.yaml", line 2, column 5
+2026-06-08 16:43:04,932 [INFO] Job start timestamp initiated.
+2026-06-08 16:43:04,933 [ERROR] Validation error or exception caught: Invalid config structure: YAML syntax error: mapping values are not allowed here
+  in "config.yaml", line 2, column 5
+2026-06-08 16:45:19,693 [INFO] Job start timestamp initiated.
+2026-06-08 16:45:19,696 [INFO] Config loaded + validated. Seed: 42, Window: 5, Version: v1
+2026-06-08 16:45:19,696 [ERROR] Validation error or exception caught: Missing input file: Data file not found at data.csv
+2026-06-08 16:46:12,736 [INFO] Job start timestamp initiated.
+2026-06-08 16:46:12,737 [INFO] Config loaded + validated. Seed: 42, Window: 5, Version: v1
+2026-06-08 16:46:12,738 [ERROR] Validation error or exception caught: Missing input file: Data file not found at data.csv
+2026-06-08 16:52:56,272 [INFO] Job start timestamp initiated.
+2026-06-08 16:52:56,273 [INFO] Config loaded + validated. Seed: 42, Window: 5, Version: v1
+2026-06-08 16:52:56,273 [ERROR] Validation error or exception caught: Missing input file: Data file not found at data.csv
+2026-06-08 16:57:27,845 [INFO] Job start timestamp initiated.
+2026-06-08 16:57:27,846 [INFO] Config loaded + validated. Seed: 42, Window: 5, Version: v1
+2026-06-08 16:57:27,866 [ERROR] Validation error or exception caught: Missing required column: 'close' header is absent.
+2026-06-08 17:03:57,147 [INFO] Job start timestamp initiated.
+2026-06-08 17:03:57,148 [INFO] Config loaded + validated. Seed: 42, Window: 5, Version: v1
+2026-06-08 17:03:57,152 [INFO] Rows loaded successfully: 7 items found.
+2026-06-08 17:03:57,152 [INFO] Processing step: Generating rolling mean indicators.
+2026-06-08 17:03:57,157 [INFO] Processing step: Evaluating core signal rules logic.
+2026-06-08 17:03:57,162 [INFO] Job completed with status: success.
